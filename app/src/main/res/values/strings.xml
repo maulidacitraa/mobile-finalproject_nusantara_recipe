@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ResepIn</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_category">Kategori</string>
+    <string name="nav_favorite">Favorit</string>
+    <string name="nav_profile">Profil</string>
+    <string name="empty_favorite">Belum ada resep favorit</string>
+    <string name="empty_search">Resep tidak ditemukan</string>
+    <string name="search_hint">Cari resep masakan…</string>
+    <string name="add_favorite">Tambah ke favorit</string>
+    <string name="remove_favorite">Hapus dari favorit</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Lingkaran putih background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,10C32,10 10,32 10,60C10,88 32,110 60,110C88,110 110,88 110,60C110,32 88,10 60,10Z" />
+
+    <!-- Piring -->
+    <path
+        android:fillColor="#E8531A"
+        android:pathData="M60,30C46,30 35,41 35,55C35,69 46,80 60,80C74,80 85,69 85,55C85,41 74,30 60,30ZM60,72C50,72 42,64 42,55C42,46 50,38 60,38C70,38 78,46 78,55C78,64 70,72 60,72Z" />
+
+    <!-- Sendok garpu -->
+    <path
+        android:fillColor="#E8531A"
+        android:pathData="M46,85L74,85L78,100L42,100Z" />
+
+    <!-- Titik tengah -->
+    <path
+        android:fillColor="#E8531A"
+        android:pathData="M56,55C56,52 57,50 60,50C63,50 64,52 64,55C64,58 63,60 60,60C57,60 56,58 56,55Z" />
+</vector>

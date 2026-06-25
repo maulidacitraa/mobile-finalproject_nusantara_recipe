@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413076261550",
+    "project_id": "resepin-881af",
+    "storage_bucket": "resepin-881af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413076261550:android:7e51b9f1d8c9ab27c27b3f",
+        "android_client_info": {
+          "package_name": "com.example.resepin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQiAdxZohJf57H_SeWweQOBZVE3f_HZWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
