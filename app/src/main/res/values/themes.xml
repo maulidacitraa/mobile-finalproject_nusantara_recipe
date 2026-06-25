@@ -1,18 +1,9 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Theme utama aplikasi -->
-    <style name="Theme.ResepIn" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/secondary</item>
-        <item name="android:windowBackground">@color/background</item>
-        <item name="android:statusBarColor">@color/primary</item>
-        <item name="android:navigationBarColor">@color/white</item>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ResepIn" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
-    <!-- Theme khusus splash — status/nav bar ikut warna primary -->
-    <style name="Theme.ResepIn.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="android:windowBackground">@color/primary</item>
-        <item name="android:statusBarColor">@color/primary_dark</item>
-        <item name="android:navigationBarColor">@color/primary</item>
-    </style>
+    <style name="Theme.ResepIn" parent="Base.Theme.ResepIn" />
 </resources>
